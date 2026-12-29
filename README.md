@@ -25,3 +25,20 @@ This Course is using the Apache Spark 3.x. I have tested all the source code and
 </p>
 
 </div>
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `01-HelloSpark/` | Project directory |
+| `01-HelloSpark-Maven/` | Project directory |
+| `02-HelloRDD/` | Project directory |
+| `03-HelloDataset/` | Project directory |
+| `04-HelloSparkSQL/` | Project directory |
+| `05-SparkSchemaDemo/` | Project directory |
+| `06-DataSinkDemo/` | Project directory |
+| `07-SparkSQLTableDemo/` | Project directory |
+| `08-ScalaNoteBook/` | Project directory |
+| `09-RowDemo/` | Project directory |
+| `10-LogFileDemo/` | Project directory |
+| `11-ExploringColumns/` | Project directory |
